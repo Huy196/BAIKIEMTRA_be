@@ -5,7 +5,7 @@ const cors = require('cors');
 const server = jsonServer.create()
 const router = jsonServer.router('users.json')
 const middlewares = jsonServer.defaults()
-const PORT = 3001;
+const PORT = 3002;
 
 // Sử dụng middleware cors
 server.use(cors());
